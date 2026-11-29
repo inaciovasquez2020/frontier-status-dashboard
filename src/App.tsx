@@ -314,6 +314,15 @@ export default function FrontierStatusDashboard() {
           <Metric label="Claim-boundary policy" value="No theorem promotion" />
         </section>
 
+        <section aria-labelledby="scoped-research-certificates" className="rounded-3xl border bg-white p-6 shadow-sm">
+          <h2 id="scoped-research-certificates" className="text-xl font-semibold">Scoped research certificates — 29 November 2026</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">
+            <li><a className="font-medium underline" href="https://github.com/inaciovasquez2020/dfm-mkc-cosmology/pull/365">DFM–MKC — electric EMD principal constraints</a>. Exact computation checks the background and auxiliary matrix, and the paper calculation gives positive kinetic and luminal principal gradient forms for the nine nonzero-momentum polarizations.</li>
+            <li><a className="font-medium underline" href="https://github.com/inaciovasquez2020/urf-core/pull/623">URF Core — simultaneous S3 conjugacy</a>. Lean proves the count of simultaneous conjugacy orbits of actual S3 tuples for every natural length.</li>
+          </ul>
+          <p className="mt-3 text-sm text-slate-600">These checks cover the linked mathematical statements. The physical origin of event sampling, viability of a complete five-dimensional action, and empirical discrimination remain open.</p>
+        </section>
+
         <section aria-labelledby="curated-releases-heading" className="rounded-3xl border bg-white p-6 shadow-sm">
           <h2 id="curated-releases-heading" className="text-lg font-semibold text-slate-900">
             Curated public research releases — 2026-11-01
