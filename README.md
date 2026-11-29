@@ -1,5 +1,12 @@
 # Frontier Status Dashboard
 
+## Scoped research certificates — 29 November 2026
+
+- [DFM–MKC — electric EMD principal constraints](https://github.com/inaciovasquez2020/dfm-mkc-cosmology/pull/365). Exact computation checks the background and auxiliary matrix, and the paper calculation gives positive kinetic and luminal principal gradient forms for the nine nonzero-momentum polarizations.
+- [URF Core — simultaneous S3 conjugacy](https://github.com/inaciovasquez2020/urf-core/pull/623). Lean proves the count of simultaneous conjugacy orbits of actual S3 tuples for every natural length.
+
+These checks cover the linked mathematical statements. The physical origin of event sampling, viability of a complete five-dimensional action, and empirical discrimination remain open.
+
 ## Public verification checkpoint update (2026-11-24)
 
 [Scoped source and merge ledger](docs/status/PUBLIC_MERGED_VERIFICATION_CHECKPOINTS_2026_11_24.md) · [Verification Explorer](https://frontier-status-dashboard.vercel.app/verification)
