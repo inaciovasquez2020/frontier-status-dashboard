@@ -301,7 +301,7 @@ export default function FrontierStatusDashboard() {
               </div>
               <h1 className="text-4xl font-semibold tracking-tight lg:text-5xl">Frontier Status Dashboard</h1>
               <p className="mt-4 text-lg leading-8 text-slate-600">
-                A deployable product surface for repository integrity, theorem-boundary status, CI health, and external-review readiness across the research program.
+                A public index of recorded repository integrity, theorem boundaries, historical CI receipts, and external-review readiness. These records are not live CI telemetry.
               </p>
             </div>
             <Button className="px-5 py-6">Export Status Report</Button>
@@ -309,9 +309,16 @@ export default function FrontierStatusDashboard() {
         </motion.section>
 
         <section className="grid gap-4 md:grid-cols-3">
-          <Metric label="Tracked repositories" value={metricRepos.length} />
-          <Metric label="Green CI surfaces" value={`${greenCount}/${metricRepos.length}`} />
+          <Metric label="Tracked status rows" value={metricRepos.length} />
+          <Metric label="Recorded green CI rows" value={`${greenCount}/${metricRepos.length}`} />
           <Metric label="Claim-boundary policy" value="No theorem promotion" />
+        </section>
+
+        <p className="text-sm text-slate-600">Recorded CI labels may refer to older revisions or intentionally disabled workflows. Check the source repository Actions page for exact-revision results. Inventory synchronization does not refresh proof or CI status.</p>
+
+        <section aria-labelledby="public-source-checkpoints-20261210" className="rounded-3xl border bg-white p-6 shadow-sm">
+          <h2 id="public-source-checkpoints-20261210" className="text-xl font-semibold">Public source checkpoints — 10 December 2026</h2>
+          <p className="mt-3 text-sm text-slate-700">Dated navigation only: <a className="underline" href="https://github.com/inaciovasquez2020/poincare-new-derivation/commit/7066f32121fbe3ed9021750a09bfffa645de5cbe">Poincaré #214</a> records scoped simplicial gluing; global descent remains open. <a className="underline" href="https://github.com/inaciovasquez2020/chronos-urf-rr/commit/0e4fb7d8ce1d6c7a48ad03685539e56f7163f9d3">Chronos #1414</a> records nonwinding quotient causal order; the complete four-event probability theorem remains open. <a className="underline" href="https://github.com/inaciovasquez2020/dfm-mkc-cosmology/commit/53587191d711c30a5f39e325c63c3cc464bf8a5a">DFM-MKC #367</a> records a DES-Dovekie likelihood baseline; empirical superiority is not established and repository-wide Lean CI is disabled.</p>
         </section>
 
         <section aria-labelledby="scoped-research-certificates" className="rounded-3xl border bg-white p-6 shadow-sm">
@@ -455,7 +462,7 @@ export default function FrontierStatusDashboard() {
 
                   <div className="rounded-2xl border bg-slate-50 p-4">
                     <div className="mb-2 flex items-center gap-2 text-sm font-medium text-slate-700">
-                      <Icon name={repo.ci === "green" ? "check" : "warning"} />
+                      <Icon name="lock" />
                       Claim boundary
                     </div>
                     <p className="text-sm leading-6 text-slate-600">{repo.boundary}</p>
